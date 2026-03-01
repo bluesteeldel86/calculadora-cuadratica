@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora Cuadrática</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="ventana">
+    <h2>f(x) = ax² + bx + c</h2>
+
+    <input id="a" placeholder="a">
+    <input id="b" placeholder="b">
+    <input id="c" placeholder="c">
+
+    <button onclick="calcular()">Calcular</button>
+
+    <p id="resultado"></p>
+    <canvas id="grafica" width="500" height="300"></canvas>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
